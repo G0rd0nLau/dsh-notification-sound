@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect x="0" y="0" width="640" height="300" fill="#f4f2ee"/>
+  <rect x="40" y="28" width="330" height="244" rx="12" fill="#ffffff" stroke="#d8d4cc"/>
+  <!-- header row: master toggle + volume -->
+  <circle cx="64" cy="58" r="9" fill="#1f6f5c"/>
+  <rect x="82" y="52" width="120" height="12" rx="6" fill="#b9b4aa"/>
+  <rect x="238" y="47" width="34" height="20" rx="10" fill="#1f6f5c"/>
+  <circle cx="262" cy="57" r="7" fill="#ffffff"/>
+  <rect x="290" y="54" width="52" height="6" rx="3" fill="#d8d4cc"/>
+  <rect x="290" y="54" width="34" height="6" rx="3" fill="#1f6f5c"/>
+  <circle cx="324" cy="57" r="6" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+  <!-- event rows -->
+  <g>
+    <rect x="56" y="86" width="14" height="14" rx="3" fill="#1f6f5c"/>
+    <rect x="82" y="89" width="96" height="8" rx="4" fill="#b9b4aa"/>
+    <rect x="238" y="86" width="56" height="18" rx="5" fill="#f4f2ee" stroke="#d8d4cc"/>
+    <circle cx="288" cy="95" r="3" fill="#b9b4aa" transform="rotate(45 288 95)"/>
+    <rect x="310" y="91" width="46" height="6" rx="3" fill="#d8d4cc"/>
+    <circle cx="336" cy="94" r="5" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+    <rect x="370" y="86" width="0" height="0" fill="none"/>
+  </g>
+  <g transform="translate(0 34)">
+    <rect x="56" y="86" width="14" height="14" rx="3" fill="#1f6f5c"/>
+    <rect x="82" y="89" width="82" height="8" rx="4" fill="#b9b4aa"/>
+    <rect x="238" y="86" width="56" height="18" rx="5" fill="#f4f2ee" stroke="#d8d4cc"/>
+    <rect x="310" y="91" width="46" height="6" rx="3" fill="#d8d4cc"/>
+    <circle cx="322" cy="94" r="5" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 68)">
+    <rect x="56" y="86" width="14" height="14" rx="3" fill="#1f6f5c"/>
+    <rect x="82" y="89" width="88" height="8" rx="4" fill="#b9b4aa"/>
+    <rect x="238" y="86" width="56" height="18" rx="5" fill="#f4f2ee" stroke="#d8d4cc"/>
+    <rect x="310" y="91" width="46" height="6" rx="3" fill="#d8d4cc"/>
+    <circle cx="330" cy="94" r="5" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 102)">
+    <rect x="56" y="86" width="14" height="14" rx="3" fill="#9a958b"/>
+    <rect x="82" y="89" width="76" height="8" rx="4" fill="#b9b4aa"/>
+    <rect x="238" y="86" width="56" height="18" rx="5" fill="#f4f2ee" stroke="#d8d4cc"/>
+    <rect x="310" y="91" width="46" height="6" rx="3" fill="#d8d4cc"/>
+    <circle cx="316" cy="94" r="5" fill="#ffffff" stroke="#9a958b" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 136)">
+    <rect x="56" y="86" width="14" height="14" rx="3" fill="#1f6f5c"/>
+    <rect x="82" y="89" width="92" height="8" rx="4" fill="#b9b4aa"/>
+    <rect x="238" y="86" width="56" height="18" rx="5" fill="#f4f2ee" stroke="#d8d4cc"/>
+    <rect x="310" y="91" width="46" height="6" rx="3" fill="#d8d4cc"/>
+    <circle cx="328" cy="94" r="5" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+  </g>
+  <!-- preview buttons column -->
+  <g fill="#e9e5dd">
+    <rect x="368" y="86" width="10" height="10" rx="3"/>
+    <rect x="368" y="120" width="10" height="10" rx="3"/>
+    <rect x="368" y="154" width="10" height="10" rx="3"/>
+    <rect x="368" y="188" width="10" height="10" rx="3"/>
+    <rect x="368" y="222" width="10" height="10" rx="3"/>
+  </g>
+  <!-- import card -->
+  <rect x="410" y="28" width="190" height="120" rx="12" fill="#ffffff" stroke="#d8d4cc"/>
+  <rect x="426" y="52" width="70" height="10" rx="5" fill="#b9b4aa"/>
+  <rect x="426" y="76" width="158" height="22" rx="6" fill="#f4f2ee" stroke="#d8d4cc" stroke-dasharray="4 3"/>
+  <rect x="440" y="84" width="60" height="6" rx="3" fill="#b9b4aa"/>
+  <rect x="426" y="108" width="64" height="22" rx="6" fill="#1f6f5c"/>
+  <rect x="444" y="116" width="28" height="6" rx="3" fill="#ffffff"/>
+  <!-- sound waves decoration -->
+  <g stroke="#1f6f5c" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M470 220c6 5 9 11 9 18s-3 13-9 18"/>
+    <path d="M492 208c10 9 15 19 15 30s-5 21-15 30" stroke="#a7e8d6"/>
+  </g>
+  <path d="M440 214h10l10-9v56l-10-9h-10z" fill="#1f6f5c"/>
+  <circle cx="522" cy="192" r="10" fill="#ffd166"/>
+</svg>

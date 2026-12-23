@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Notification sounds",
+    "description": "Plays sounds when the assistant finishes an answer, requests permission, asks a question, errors, or a subagent settles, plus a UI click effect. Bundles an original deep-sea themed sound pack and OpenCode's 45-clip library (MIT), with two switchable presets — Default preset (deep-sea originals) and Opencode preset (OpenCode's official mapping) — plus Restore defaults and custom sound import under Settings → Sounds. Sounds play in the open DeepSeek Harness web page and start after your first interaction with it (browser autoplay policy).",
+    "detail": "docs/DETAIL.md"
+  }
+}

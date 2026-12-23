@@ -1,0 +1,63 @@
+{
+    "name": "dsh-notification-sound",
+    "version": "0.4.1",
+    "description": "Notification sounds for DeepSeek Harness: answer complete, permission request, question, error, subagent, and UI click. Ships an original deep-sea themed sound pack and OpenCode's clip library, with switchable Default and Opencode presets, restore-defaults and custom sound import in Settings.",
+    "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "deepseek",
+        "sounds",
+        "notification",
+        "deep-sea"
+    ],
+    "license": "MIT",
+    "type": "module",
+    "main": "index.js",
+    "icon": "./icon.svg",
+    "exports": {
+        ".": "./index.js",
+        "./client": "./client.js",
+        "./locale/*.json": "./locale/*.json",
+        "./icon": "./icon.svg",
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.js",
+        "client.js",
+        "cordis.patch.yml",
+        "assets/deepsea/*.wav",
+        "assets/opencode/*.mp3",
+        "assets/opencode/LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "locale/*.json",
+        "docs",
+        "icon.svg",
+        "README.md",
+        "README.zh.md",
+        "LICENSE"
+    ],
+    "engines": {
+        "dsh": "^0.3.0-rc.4"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/G0rd0nLau/dsh-notification-sound.git"
+    },
+    "bugs": {
+        "url": "https://github.com/G0rd0nLau/dsh-notification-sound/issues"
+    },
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis.patch.yml"
+        },
+        "client": {
+            "platform": "web",
+            "immediately": true,
+            "inject": [
+                "@deepseek-ai/dsh-client-locale",
+                "@deepseek-ai/dsh-client-ui-settings"
+            ]
+        }
+    }
+}
